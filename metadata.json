@@ -1,0 +1,5 @@
+{
+  "name": "ChromaVision: Art Student Color Challenge",
+  "description": "A high-precision color sensitivity game designed for artists. Identify subtle hue, saturation, and lightness differences across a minimalist grid.",
+  "requestFramePermissions": []
+}
